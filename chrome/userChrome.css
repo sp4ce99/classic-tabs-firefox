@@ -65,5 +65,10 @@
   }
 }
 #sidebar-panel-header {
-  padding: 5px 10px 5px 20px !important;
+  padding: 15px!important;
+  display: flex;
+  justify-content: center;
+}
+[data-l10n-id="sidebar-panel-header-close-button"] {
+  display: none !important;
 }
