@@ -68,8 +68,9 @@
   padding: 18px!important;
   display: flex;
   justify-content: center!important;
-  background-color: #36363a;
+  background-color: #235DDA; /* try #343434 or #235DDA */
   color: white;
+  border-radius: 10px 10px 0 0;
 }
 [data-l10n-id="sidebar-panel-header-close-button"] {
   display: none!important;
@@ -77,4 +78,11 @@
 #sidebar-box {
   border: 0!important;
   margin-right: 2px;
+}
+.sidebar-panel-title {
+  font-weight: normal;
+  font-size: 18px;
+}
+.sidebar-panel-heading h4 {
+  margin: 0!important;
 }
