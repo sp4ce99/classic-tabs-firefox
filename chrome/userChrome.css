@@ -68,7 +68,7 @@
   padding: 18px!important;
   display: flex;
   justify-content: center!important;
-  background-color: #19191c;
+  background-color: #36363a;
   color: white;
 }
 [data-l10n-id="sidebar-panel-header-close-button"] {
@@ -76,5 +76,5 @@
 }
 #sidebar-box {
   border: 0!important;
-  margin-right: 1px;
+  margin-right: 2px;
 }
