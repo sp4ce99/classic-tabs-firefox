@@ -34,5 +34,7 @@
 * [https://addons.mozilla.org/en-US/firefox/addon/profileVIOLETcolor](https://addons.mozilla.org/en-US/firefox/addon/profilevioletcolor)  
 * [https://addons.mozilla.org/en-US/firefox/addon/blackwindow](https://addons.mozilla.org/en-US/firefox/addon/blackwindow)  
 
-*Feel free to try my Firefox add-on for bookmarks in the sidebar  
+------------------------------------------------------------------
+
+*Feel free to try **saveIN**, my Firefox add-on for bookmarks in the sidebar  
 [https://addons.mozilla.org/en-US/firefox/addon/savein](https://addons.mozilla.org/en-US/firefox/addon/savein)*
