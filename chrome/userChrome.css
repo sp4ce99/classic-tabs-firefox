@@ -74,3 +74,6 @@
 .sidebar-panel-heading h4 {
   margin: 0!important;
 }
+.browserContainer {
+  border: 0!important;
+}
