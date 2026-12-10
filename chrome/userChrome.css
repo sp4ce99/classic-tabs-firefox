@@ -17,22 +17,13 @@
   border: 0!important;
 }
 #nav-bar-customization-target {
-  margin-top: 5px;
-  margin-bottom: 5px;
+  margin: 5px 0;
 }
 .tab-content {
   padding: 0 10px!important;
 }
 .tab-label {
   font-size: 1.1em;
-}
-.tab-throbber, 
-.tab-icon-pending, 
-.tab-icon-image, 
-.tab-sharing-icon-overlay, 
-.tab-icon-overlay {
-  height: 18px;
-  width: 18px;
 }
 #PersonalToolbar {
   padding-bottom: 5px!important;
