@@ -1,7 +1,9 @@
 .tab-background {
+  box-shadow: none!important;
   border-radius: 0!important;
   margin: 0!important;
   outline: none!important;
+  border: 0!important;
 }
 #TabsToolbar {
   border-bottom: none!important;
@@ -10,11 +12,6 @@
   padding: 0!important;
   height: 45px!important;
   overflow-clip-margin: 0!important;
-}
-.tab-background[selected="true"] {
-  box-shadow: none!important;
-  margin-bottom: 0!important;
-  border: 0!important;
 }
 #nav-bar-customization-target {
   margin: 5px 0;
