@@ -24,15 +24,15 @@
 
 
 ## ☠ Some Great Themes for Classic Tabs Firefox
-* [https://addons.mozilla.org/en-US/firefox/addon/whitewindow](https://addons.mozilla.org/en-US/firefox/addon/whitewindow)  
-* [https://addons.mozilla.org/en-US/firefox/addon/microsoft-windows-xp1](https://addons.mozilla.org/en-US/firefox/addon/microsoft-windows-xp1)  
+* [https://addons.mozilla.org/en-US/firefox/addon/WhiteWindow](https://addons.mozilla.org/en-US/firefox/addon/whitewindow)  
+* [https://addons.mozilla.org/en-US/firefox/addon/MicrosoftWindowsXP1](https://addons.mozilla.org/en-US/firefox/addon/microsoft-windows-xp1)  
 * [https://addons.mozilla.org/en-US/firefox/addon/profilePINKcolor](https://addons.mozilla.org/en-US/firefox/addon/profilepinkcolor)  
 * [https://addons.mozilla.org/en-US/firefox/addon/profileGREENcolor](https://addons.mozilla.org/en-US/firefox/addon/profilegreencolor)  
 * [https://addons.mozilla.org/en-US/firefox/addon/profileREDcolor](https://addons.mozilla.org/en-US/firefox/addon/profileredcolor)  
 * [https://addons.mozilla.org/en-US/firefox/addon/profileORANGEcolor](https://addons.mozilla.org/en-US/firefox/addon/profileorangecolor)  
 * [https://addons.mozilla.org/en-US/firefox/addon/profileBLUEcolor](https://addons.mozilla.org/en-US/firefox/addon/profilebluecolor)  
 * [https://addons.mozilla.org/en-US/firefox/addon/profileVIOLETcolor](https://addons.mozilla.org/en-US/firefox/addon/profilevioletcolor)  
-* [https://addons.mozilla.org/en-US/firefox/addon/blackwindow](https://addons.mozilla.org/en-US/firefox/addon/blackwindow)  
+* [https://addons.mozilla.org/en-US/firefox/addon/BlackWindow](https://addons.mozilla.org/en-US/firefox/addon/blackwindow)  
 
 ------------------------------------------------------------------
 
