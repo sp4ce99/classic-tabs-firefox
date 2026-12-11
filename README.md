@@ -23,7 +23,7 @@
 8. **Restart** Firefox to apply the changes
 
 
-## ☠ Some Great Themes for Classic Tabs Firefox
+## ☠ Use these themes for Classic Tabs Firefox
 * [https://addons.mozilla.org/en-US/firefox/addon/WhiteWindow](https://addons.mozilla.org/en-US/firefox/addon/whitewindow)  
 * [https://addons.mozilla.org/en-US/firefox/addon/MicrosoftWindowsXP1](https://addons.mozilla.org/en-US/firefox/addon/microsoft-windows-xp1)  
 * [https://addons.mozilla.org/en-US/firefox/addon/profilePINKcolor](https://addons.mozilla.org/en-US/firefox/addon/profilepinkcolor)  
