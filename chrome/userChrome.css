@@ -17,7 +17,7 @@
   overflow-clip-margin: 0!important;
 }
 #nav-bar {
-  border: 0;
+  border: 0!important;
 }
 #nav-bar-customization-target {
   margin: 5px 0;
