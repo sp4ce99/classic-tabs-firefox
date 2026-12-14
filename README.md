@@ -1,9 +1,7 @@
 <h1>🦊 Classic Tabs for Firefox</h1>
 
---> Tested on last version of Firefox 162.0  
-**Update 12/12/2026** : Improve focus urlbar.  
-
----------------------------------------------  
+* Tested on last version of Firefox 162.0  
+* **Update 12/12/2026** : Improve focus urlbar.  
 
 **The first step** is to go to the **[INSTALL](#-install)** section, and then **you can install** a recommended **[THEME](#-use-these-themes-for-classic-tabs-firefox)**.  
 Additionally, you need to use window density automatic (default).  
