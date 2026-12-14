@@ -3,7 +3,7 @@
 * Tested on last version of Firefox 162.0  
 * **Update 12/12/2026** : Improve focus urlbar.  
 
-**The first step** is to go to the **[INSTALL](#-install)** section, and then **you can install** a recommended **[THEME](#-use-these-themes-for-classic-tabs-firefox)**.  
+**THE FIRST STEP** is to go to the **[INSTALL](#-install)** section, and then **you can install** a recommended **[THEME](#-use-these-themes-for-classic-tabs-firefox)**.  
 Additionally, you need to use window density automatic (default).  
 
 <img src="preview/screenshot-2026-12-13_08-36-23-firefox4.jpg" width="100%" alt="Preview">
