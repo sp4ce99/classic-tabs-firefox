@@ -1,15 +1,19 @@
 /*
-  IMPORTANT : Use window density automatic (default)
+  Classic Tabs for Firefox by sp4ce
+  Tested on the latest stable version of Firefox
+  You need to use window density automatic (default)
+  https://github.com/sp4ce99/classic-tabs-firefox
 */
+
+#TabsToolbar {
+  border-bottom: none!important;
+}
 .tab-background {
   box-shadow: none!important;
   border-radius: 0!important;
   margin: 0!important;
   outline: none!important;
   border: 0!important;
-}
-#TabsToolbar {
-  border-bottom: none!important;
 }
 .tabbrowser-tab {
   padding: 0!important;
@@ -26,10 +30,7 @@
   padding: 0 10px!important;
 }
 .tab-label {
-  font-size: 1.1em;
-}
-#PersonalToolbar {
-  padding-bottom: 5px!important;
+  font-size: 16px!important;
 }
 #tabs-newtab-button, #vertical-tabs-newtab-button {
   padding: 0!important;
@@ -39,9 +40,6 @@
   height: 100%!important;
   width: 45px!important;
   border-radius: 0!important;
-}
-.titlebar-spacer {
-  width: 0px!important;
 }
 #tabbrowser-tabs[orient="horizontal"] tab-split-view-wrapper {
   border-radius: 0!important;
@@ -57,6 +55,9 @@
   & .tabbrowser-tab:last-child {
     border-inline-start: 0!important;
   }
+}
+#PersonalToolbar {
+  padding-bottom: 5px!important;
 }
 #sidebar-panel-header {
   padding: 18px!important;
@@ -86,8 +87,6 @@
 .button-background {
   border: 0!important;
 }
-
-/* URLBAR */
 .urlbar-background {
   border: 0!important;
 }
@@ -104,4 +103,7 @@
     border-radius: 0!important;
     margin-top: -1px!important;
   }
+}
+.titlebar-spacer {
+  width: 0px!important;
 }
