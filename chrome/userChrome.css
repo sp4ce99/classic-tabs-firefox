@@ -59,13 +59,15 @@
 #PersonalToolbar {
   padding-bottom: 5px!important;
 }
+#sidebar-box {
+  overflow: hidden;
+}
 #sidebar-panel-header {
   padding: 18px!important;
   display: flex;
   justify-content: center!important;
   background-color: #235DDA; /* #343434 */
   color: white;
-  border-radius: 10px 10px 0 0;
 }
 [data-l10n-id="sidebar-panel-header-close-button"] {
   display: none!important;
